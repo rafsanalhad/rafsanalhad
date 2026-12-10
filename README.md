@@ -12,7 +12,7 @@
 Hi, I'm **Muhammad Harafsan Alhad**, a passionate fullstack developer from **Indonesia**.  
 I love building **fullstack applications**, experimenting with **game development**, and exploring the world of **cyber security**.  
 
-- 🔭 Currently working on **[Techiets](https://techiets.com/)**  
+- 🔭 Currently working on **[NR Tech Studio](https://nrtechstudio.com/)**  
 - 🌱 Learning **Express.js, Next.js, Python**  
 - 💬 Ask me about **React.js, Express.js, Next.js, Laravel**  
 - ⚡ Fun fact: I love mixing **gaming 🎮 + coding 💻**  
